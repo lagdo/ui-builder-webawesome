@@ -1,6 +1,8 @@
 <?php
 
-namespace Lagdo\UiBuilder\WebAwesome\Component\Traits;
+declare(strict_types=1);
+
+namespace Lagdo\UiBuilder\WebAwesome\Component\Mixin;
 
 use Lagdo\HtmlBuilder\Element\Html;
 use Lagdo\HtmlBuilder\HtmlElement;
