@@ -6,6 +6,8 @@ namespace Lagdo\UiBuilder\WebAwesome\Component;
 
 use Lagdo\UiBuilder\Component\DropdownButtonComponent as BaseComponent;
 
+use function count;
+
 class DropdownButtonComponent extends BaseComponent
 {
     /**
@@ -21,7 +23,7 @@ class DropdownButtonComponent extends BaseComponent
         $this->element()->setAttributes([
             'appearance' => 'filled',
             'slot' => 'trigger',
-            'with-caret' => true,
+            'with-caret' => count($this->children()) === 0,
         ]);
     }
 }
